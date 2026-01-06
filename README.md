@@ -7,6 +7,9 @@ This project implements a **Retrieval-Augmented Generation (RAG)** pipeline usin
 - **Conditional Loading**: The system checks if a vectorstore already exists.
     - **First Run**: Loads the PDF, splits it, creates embeddings, and saves the vectorstore.
     - **Subsequent Runs**: Skips processing and loads the existing vectorstore directly for faster queries.
+- **Tech Stack**:
+    - **Vector Database**: [Chroma DB](https://www.trychroma.com/) is used to store and retrieve document embeddings efficiently.
+    - **LLM**: Uses OpenAI's **gpt-3.5-turbo** for generating answers based on the retrieved context.
 - **Modular Design**:
     - `document-retrival.py`: Main execution script.
     - `rag_setup.py`: Configuration and path management.
